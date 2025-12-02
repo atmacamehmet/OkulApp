@@ -1,0 +1,180 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{FA2DA77F-6E7B-4E2B-A5A2-1AEEA0E8C760}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>OKUL_APP</RootNamespace>
+    <AssemblyName>OKUL_APP</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Configuration.ConfigurationManager, Version=9.0.0.7, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Configuration.ConfigurationManager.9.0.7\lib\net462\System.Configuration.ConfigurationManager.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="frmBolumler.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmBolumler.Designer.cs">
+      <DependentUpon>frmBolumler.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmDersler.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmDersler.Designer.cs">
+      <DependentUpon>frmDersler.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmLoglar.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmLoglar.Designer.cs">
+      <DependentUpon>frmLoglar.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmOgrenciler.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmOgrenciler.Designer.cs">
+      <DependentUpon>frmOgrenciler.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmOgretmenler.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmOgretmenler.Designer.cs">
+      <DependentUpon>frmOgretmenler.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmAnasayfa.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmAnasayfa.Designer.cs">
+      <DependentUpon>frmAnasayfa.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmSinavlar.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmSinavlar.Designer.cs">
+      <DependentUpon>frmSinavlar.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmSiniflar.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmSiniflar.Designer.cs">
+      <DependentUpon>frmSiniflar.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmSonuclar.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmSonuclar.Designer.cs">
+      <DependentUpon>frmSonuclar.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Model\BolumModel.cs" />
+    <Compile Include="Model\DerslerModel.cs" />
+    <Compile Include="Model\OgrencilerModel.cs" />
+    <Compile Include="Model\OgretmenlerModel.cs" />
+    <Compile Include="Model\SehirModel.cs" />
+    <Compile Include="Model\SinavlarModel.cs" />
+    <Compile Include="Model\SinavTipiModel.cs" />
+    <Compile Include="Model\SinifModel.cs" />
+    <Compile Include="Model\SonucModel.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Service\BolumService.cs" />
+    <Compile Include="Service\DerslerService.cs" />
+    <Compile Include="Service\LoglarService.cs" />
+    <Compile Include="Service\OgrencilerService.cs" />
+    <Compile Include="Service\OgretmenlerService.cs" />
+    <Compile Include="Service\SehirService.cs" />
+    <Compile Include="Service\SinavlarService.cs" />
+    <Compile Include="Service\SinavTipiService.cs" />
+    <Compile Include="Service\SiniflarService.cs" />
+    <Compile Include="Service\SonucService.cs" />
+    <Compile Include="SqlHelper\SqlHelper.cs" />
+    <EmbeddedResource Include="frmBolumler.resx">
+      <DependentUpon>frmBolumler.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmDersler.resx">
+      <DependentUpon>frmDersler.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmLoglar.resx">
+      <DependentUpon>frmLoglar.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmOgrenciler.resx">
+      <DependentUpon>frmOgrenciler.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmOgretmenler.resx">
+      <DependentUpon>frmOgretmenler.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmAnasayfa.resx">
+      <DependentUpon>frmAnasayfa.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmSinavlar.resx">
+      <DependentUpon>frmSinavlar.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmSiniflar.resx">
+      <DependentUpon>frmSiniflar.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmSonuclar.resx">
+      <DependentUpon>frmSonuclar.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
